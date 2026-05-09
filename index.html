@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Study Zone | English Medium O & A Level Coaching in Dhaka</title>
+    <meta name="description" content="Study Zone: English Medium O & A Level Coaching in Dhaka. Expert instructors, proven results. House # 4, 5 Chandi Charan Bosh St, Dhaka 1203.">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Outfit:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <!-- FontAwesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="css/styles.css">
+    <script>
+        window.onerror = function(msg, url, line) {
+            document.getElementById('app').innerHTML = '<div style="color:red; padding:2rem; background:white; position:fixed; top:0; left:0; width:100%; z-index:9999;"><h1>Error Detected</h1><p>' + msg + '</p><p>File: ' + url + '</p><p>Line: ' + line + '</p><button onclick="location.reload()" style="margin-top:1rem; padding:0.5rem 1rem;">Reload Page</button></div>';
+        };
+    </script>
+</head>
+<body>
+    <div id="app">
+        <div style="display: flex; align-items: center; justify-content: center; height: 100vh; font-family: sans-serif;">
+            <p>Loading Study Zone...</p>
+        </div>
+    </div>
+
+    <!-- Toast Notification -->
+    <div id="toast" class="toast">
+        <i class="fa-solid fa-circle-check"></i>
+        <span id="toast-message"></span>
+    </div>
+
+    <!-- Scripts -->
+    <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+    <script src="js/components.js"></script>
+    <script src="js/pages.js"></script>
+    <script src="js/admin.js"></script>
+    <script src="js/app.js"></script>
+</body>
+</html>
